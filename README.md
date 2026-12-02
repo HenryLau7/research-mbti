@@ -45,7 +45,7 @@ RBTI 是一个把科研生活、组会创伤、deadline 文化和人格测试揉
 <tr>
 <td align="center" width="25%">
   <strong>Total Results</strong><br />
-  <code>1227</code>
+  <code>1228</code>
 </td>
 <td align="center" width="25%">
   <strong>Top Persona</strong><br />
@@ -57,7 +57,7 @@ RBTI 是一个把科研生活、组会创伤、deadline 文化和人格测试揉
 </td>
 <td align="center" width="25%">
   <strong>Last Sync</strong><br />
-  <code>2026-12-01 19:01 UTC+8</code>
+  <code>2026-12-02 16:51 UTC+8</code>
 </td>
 </tr>
 </table>
@@ -69,7 +69,7 @@ Live snapshot, auto-refreshed every 10 minutes.
 | # | Type | Count | Share | Bar |
 | --- | --- | ---: | ---: | --- |
 | 1 | **TDDL** 拖延者 | 182 | 14.8% | `###.................` |
-| 2 | **QUIT** 回家吧孩子 | 156 | 12.7% | `###.................` |
+| 2 | **QUIT** 回家吧孩子 | 157 | 12.8% | `###.................` |
 | 3 | **CHILL** 佛系选手 | 115 | 9.4% | `##..................` |
 | 4 | **NO.1** 导师の爱 | 81 | 6.6% | `#...................` |
 | 5 | **DRUG** 瘾君子 | 79 | 6.4% | `#...................` |
@@ -80,7 +80,7 @@ Live snapshot, auto-refreshed every 10 minutes.
 | # | Type | Count | Share | Bar |
 | --- | --- | ---: | ---: | --- |
 | 1 | TDDL 拖延者 | 182 | 14.8% | `###.................` |
-| 2 | QUIT 回家吧孩子 | 156 | 12.7% | `###.................` |
+| 2 | QUIT 回家吧孩子 | 157 | 12.8% | `###.................` |
 | 3 | CHILL 佛系选手 | 115 | 9.4% | `##..................` |
 | 4 | NO.1 导师の爱 | 81 | 6.6% | `#...................` |
 | 5 | DRUG 瘾君子 | 79 | 6.4% | `#...................` |
