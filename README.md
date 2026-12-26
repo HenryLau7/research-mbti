@@ -45,7 +45,7 @@ RBTI 是一个把科研生活、组会创伤、deadline 文化和人格测试揉
 <tr>
 <td align="center" width="25%">
   <strong>Total Results</strong><br />
-  <code>1233</code>
+  <code>1234</code>
 </td>
 <td align="center" width="25%">
   <strong>Top Persona</strong><br />
@@ -57,7 +57,7 @@ RBTI 是一个把科研生活、组会创伤、deadline 文化和人格测试揉
 </td>
 <td align="center" width="25%">
   <strong>Last Sync</strong><br />
-  <code>2026-12-27 01:02 UTC+8</code>
+  <code>2026-12-27 01:12 UTC+8</code>
 </td>
 </tr>
 </table>
@@ -94,7 +94,7 @@ Live snapshot, auto-refreshed every 10 minutes.
 | 13 | BUG-s 学术蝗虫 | 48 | 3.9% | `#...................` |
 | 14 | MUTE 宝娟嗓 | 43 | 3.5% | `#...................` |
 | 15 | MONK 苦行僧 | 36 | 2.9% | `#...................` |
-| 16 | SH!T 共一第二 | 26 | 2.1% | `#...................` |
+| 16 | SH!T 共一第二 | 27 | 2.2% | `#...................` |
 | 17 | NERD 小呆呆 | 23 | 1.9% | `#...................` |
 | 18 | CNKI 翟天临 | 21 | 1.7% | `#...................` |
 | 19 | NMSL 你没事了 | 8 | 0.6% | `#...................` |
